@@ -115,3 +115,5 @@ replace (
 	github.com/consensys/gnark => github.com/brevis-network/gnark v0.1.0
 	github.com/ethereum/go-ethereum => github.com/celer-network/go-ethereum v0.0.0-20250328211401-63ec28a3ab84
 )
+
+replace golang.org/x/crypto v0.31.0 => patch.socket.dev/gopatch/d991d085-066f-4efa-a6f8-98d8396ee9c0 v0.31.0-socketpatch.1
